@@ -12,7 +12,7 @@ interface Calendar extends Entity {
   holidays: string[];
 }
 
-interface Filing extends Entity {
+export interface Filing extends Entity {
   agreementVersion: string;
   reporter: string;
   reporterRole: 'brand' | 'plant';

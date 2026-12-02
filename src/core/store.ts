@@ -18,7 +18,7 @@ export interface Event {
   orgs: string[];
   actor: string;
   at: Instant;
-  detail: Record<string, unknown>;
+  detail: unknown;
 }
 
 type Audit = Omit<Event, 'sequence' | 'actor' | 'at'>;

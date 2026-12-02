@@ -21,6 +21,7 @@ const directory = {
   recipient: {org:'market',role:'warehouse'},
   north: {org:'north-county',role:'regulator'},
   south: {org:'south-county',role:'regulator'},
+  east: {org:'east-county',role:'regulator'},
   outside: {org:'other-brand',role:'brand'},
   otherPlant: {org:'other-plant',role:'plant'},
 };
